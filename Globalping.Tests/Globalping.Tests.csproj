@@ -1,10 +1,10 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
         <PropertyGroup Condition=" '$(OS)' == 'Windows_NT' ">
-                <TargetFrameworks>net8.0;net472</TargetFrameworks>
+                <TargetFrameworks>net10.0;net472</TargetFrameworks>
         </PropertyGroup>
         <PropertyGroup Condition=" '$(OS)' != 'Windows_NT' ">
-                <TargetFrameworks>net8.0</TargetFrameworks>
+                <TargetFrameworks>net10.0</TargetFrameworks>
         </PropertyGroup>
         <PropertyGroup>
                 <ImplicitUsings>enable</ImplicitUsings>
@@ -37,7 +37,7 @@
         <ItemGroup>
                 <ProjectReference Include="../Globalping/Globalping.csproj" />
                 <ProjectReference Include="../Globalping.PowerShell/Globalping.PowerShell.csproj" />
-                <ProjectReference Include="../Globalping.Examples/Globalping.Examples.csproj" Condition=" '$(TargetFramework)' == 'net8.0' " />
+                <ProjectReference Include="../Globalping.Examples/Globalping.Examples.csproj" Condition=" '$(TargetFramework)' == 'net10.0' " />
         </ItemGroup>
 
 </Project>

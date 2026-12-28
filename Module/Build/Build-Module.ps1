@@ -93,7 +93,7 @@ Build-Module -ModuleName 'Globalping' {
         ResolveBinaryConflictsName        = 'Globalping.PowerShell'
         NETProjectName                    = 'Globalping.PowerShell'
         NETConfiguration                  = 'Release'
-        NETFramework                      = 'net8.0', 'net472'
+        NETFramework                      = 'net10.0', 'net472'
         NETProjectPath                    = "$PSScriptRoot\..\..\Globalping.PowerShell"
         NETHandleAssemblyWithSameName     = $true
         DotSourceLibraries                = $true

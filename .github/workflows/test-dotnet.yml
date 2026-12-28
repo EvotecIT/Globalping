@@ -14,7 +14,7 @@ on:
       - master
 
 env:
-  DOTNET_VERSION: '8.x'
+  DOTNET_VERSION: '10.x'
   BUILD_CONFIGURATION: 'Release'
 
 jobs:
