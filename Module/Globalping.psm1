@@ -1,7 +1,7 @@
 ﻿# to speed up development adding direct path to binaries, instead of the the Lib folder
 $Development = $true
 $DevelopmentPath = "$PSScriptRoot\..\Globalping.PowerShell\bin\Debug"
-$DevelopmentFolderCore = "net8.0"
+$DevelopmentFolderCore = "net10.0"
 $DevelopmentFolderDefault = "net472"
 $BinaryModules = @(
     "Globalping.PowerShell.dll"
